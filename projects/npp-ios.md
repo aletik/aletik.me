@@ -8,6 +8,10 @@ tags: [nextpad++, ios, iphone, iPad]
 ![ios](npp-ios/npp-ios.webp)
 
 
+<div style="text-align: center">
+ <download-button href="https://nextpad.org/download/ios.html" variant="primary" icon="download">Nextpad++ for iPhone and iPad Home</download-button>
+</div>
+
 Nextpad++ comes to iOS (iPad and iPhone). It will become more and more polished and useful and will catch up to its macOS and Linux siblings very soon.
 
 I'm extremely greateful for your support. Your support keeps the macOS and Linux versions and all current and future plugins free, and it lets me keep building new free tools. Thank You. 
